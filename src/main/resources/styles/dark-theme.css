@@ -1,0 +1,131 @@
+.app-root {
+    -fx-background-color: #0b1120;
+    -fx-font-family: "Segoe UI", "Inter", sans-serif;
+}
+
+.app-title {
+    -fx-text-fill: #94a3b8;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.timer-card {
+    -fx-background-color: #111827;
+    -fx-background-radius: 20px;
+    -fx-border-color: #1f2937;
+    -fx-border-radius: 20px;
+    -fx-border-width: 1px;
+    -fx-padding: 32px 28px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.45), 24, 0.2, 0, 8);
+}
+
+.state-badge {
+    -fx-padding: 6px 16px;
+    -fx-background-radius: 999px;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.timer-display {
+    -fx-text-fill: #f8fafc;
+    -fx-font-family: "Consolas", "Cascadia Mono", monospace;
+    -fx-font-size: 64px;
+    -fx-font-weight: bold;
+}
+
+.timer-progress {
+    -fx-pref-height: 8px;
+}
+
+.timer-progress > .track {
+    -fx-background-color: #1e293b;
+    -fx-background-radius: 999px;
+}
+
+.timer-progress > .bar {
+    -fx-background-radius: 999px;
+    -fx-background-insets: 0;
+}
+
+.sessions-label {
+    -fx-text-fill: #94a3b8;
+    -fx-font-size: 13px;
+}
+
+.action-button {
+    -fx-min-width: 128px;
+    -fx-padding: 11px 20px;
+    -fx-background-radius: 12px;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.primary-button {
+    -fx-text-fill: #ffffff;
+}
+
+.secondary-button {
+    -fx-background-color: #1e293b;
+    -fx-text-fill: #cbd5e1;
+    -fx-border-color: #334155;
+    -fx-border-radius: 12px;
+}
+
+.secondary-button:hover {
+    -fx-background-color: #334155;
+}
+
+.secondary-button:disabled {
+    -fx-opacity: 0.45;
+    -fx-cursor: default;
+}
+
+/* Paleta dinamica segun estado */
+.state-idle .state-badge {
+    -fx-background-color: rgba(148, 163, 184, 0.16);
+    -fx-text-fill: #cbd5e1;
+}
+.state-idle .primary-button,
+.state-idle .timer-progress > .bar {
+    -fx-background-color: #6366f1;
+}
+.state-idle .primary-button:hover {
+    -fx-background-color: #4f46e5;
+}
+
+.state-focus .state-badge {
+    -fx-background-color: rgba(99, 102, 241, 0.22);
+    -fx-text-fill: #a5b4fc;
+}
+.state-focus .primary-button,
+.state-focus .timer-progress > .bar {
+    -fx-background-color: #6366f1;
+}
+.state-focus .primary-button:hover {
+    -fx-background-color: #4f46e5;
+}
+
+.state-break .state-badge {
+    -fx-background-color: rgba(16, 185, 129, 0.20);
+    -fx-text-fill: #6ee7b7;
+}
+.state-break .primary-button,
+.state-break .timer-progress > .bar {
+    -fx-background-color: #10b981;
+}
+.state-break .primary-button:hover {
+    -fx-background-color: #059669;
+}
+
+.state-paused .state-badge {
+    -fx-background-color: rgba(245, 158, 11, 0.20);
+    -fx-text-fill: #fcd34d;
+}
+.state-paused .primary-button,
+.state-paused .timer-progress > .bar {
+    -fx-background-color: #f59e0b;
+}
+.state-paused .primary-button:hover {
+    -fx-background-color: #d97706;
+}
