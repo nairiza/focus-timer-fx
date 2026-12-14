@@ -1,0 +1,19 @@
+# Compilación de Maven
+target/
+
+# Archivos compilados de Java
+*.class
+*.jar
+*.war
+
+# Configuración local de IDEs
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
